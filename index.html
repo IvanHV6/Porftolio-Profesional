@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortFolio Iván Hernández Vegue</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+
+     <!------------------------------------------------------------
+        COLUMNA IZQUIERDA (IMAGEN + MENÚ DE NAVEGACIÓN)
+        Esta parte es fija y se mantiene igual en todas las páginas
+    ------------------------------------------------------------->
+    <header class="columnanav">
+
+        <!----------- IMAGEN DE PRESENTACIÓN DEL PORTFOLIO ----------->
+        <img src="img/IvanHernandez.png" id="imgperfil" alt="Ivan Hernández Vegue">
+
+        <!---------------------- MENÚ DE NAVEGACIÓN ---------------------->
+        <nav>
+            <ul>
+                <li><a class="active" href="index.html">Iván</a></li>
+                <li><a href="views/descripcion.html">Descripción</a></li>
+                <li><a href="views/portfolio.html">Portfolio</a></li>
+                <li><a href="views/skills.html">Skills</a></li>
+                <li><a href="views/contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!---------------------- CONTENIDO PRINCIPAL ---------------------->
+   
+    <main class="main-content">
+
+        <!----------- TÍTULO PRINCIPAL ----------->
+        <h1 class="titulo" id="typewriter"></h1>
+
+        <!----------- TEXTO DE PRESENTACIÓN ----------->
+        <p class="descripcion">
+            Bienvenidos a mi Portfolio profesional enfocado a mi gran pasión que es comenzar a trabajar en el mundo de la programación y desarrollo web.
+        </p>
+
+        <!----------- INFORMACIÓN DE CONTACTO ----------->
+        <p class="contacta">
+            Puedes ponerte en contacto conmigo a través de mi correo:
+            <span class="resaltar">ivan.recas@hotmail.com</span>
+        </p>
+
+         <!----------- ICONOS DE REDES SOCIALES ESTA PARTE ES FIJA ----------->
+        <div class="contenedor-redessociales">
+            <a href="https://github.com/IvanHV6" class="logoredsocial" target="_blank">
+                <img src="img/Logos_redessociales/Github.svg" alt="GitHub">
+                
+            </a>
+            <a href="https://www.linkedin.com/in/ivan-hernandez-vegue-a54a173b9/" class="logoredsocial" target="_blank">
+                <img src="img/Logos_redessociales/linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://discord.com/users/1459692617725120653" class="logoredsocial" target="_blank">
+                <img src="img/Logos_redessociales/discord.svg" alt="Discord">
+            </a>
+        </div>
+            <a href="docs/Currículum Vitae IVAN.pdf" target="_blank" class="btn-cv">VER CV</a>
+    </main>
+       <script src="js/script.js"></script>
+</body>
+</html>

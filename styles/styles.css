@@ -1,0 +1,564 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+html{
+    width: 100%;
+    height: 100%;
+}
+
+html body{
+    background-color: #757575;
+    font-family: Arial, sans-serif;
+}
+
+
+/*--------------------------------------------------------------
+    ESTILOS GENERALES DEL INDEX
+--------------------------------------------------------------*/
+
+/*----- CONTENEDOR PRINCIPAL DEL LAYOUT (COLUMNA IZQUIERDA + CONTENIDO) -----*/
+body{
+    display: flex;
+}
+
+
+/*--------------------------------------------------------------
+    COLUMNA IZQUIERDA (IMAGEN + MENÚ)
+--------------------------------------------------------------*/
+
+/*----- CONTENEDOR DE LA COLUMNA IZQUIERDA -----*/
+.columnanav{
+    width: 200px;
+    background-color: #c5c5c5;
+    border: 2px solid #a5a5a5;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+
+/*----- IMAGEN DE PERFIL -----*/
+#imgperfil{
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 200px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/*----- MENÚ DE NAVEGACIÓN -----*/
+nav{
+    text-align: justify;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+nav ul{
+    list-style: none;
+    margin-left: 5px;
+}
+
+nav ul li a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    color: #000000;
+    text-decoration: none;
+    display: block;
+    padding: 8px 12px;
+}
+
+/*----- ESTILO DEL ENLACE ACTIVO -----*/
+nav ul li a.active{
+    font-weight: bold;
+    background-color: #e6e6e6;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+nav a.active{
+    text-decoration: underline;
+    position: relative;
+    font-weight: bold;
+}
+
+
+/*--------------------------------------------------------------
+    CONTENIDO PRINCIPAL DEL INDEX
+--------------------------------------------------------------*/
+
+/*----- CONTENEDOR DEL CONTENIDO PRINCIPAL -----*/
+
+.main-content{
+    flex: 10;
+    display: flex;
+    flex-direction: column;
+    margin:200px 0px 0px 220px;
+    gap: 20px;
+    max-width: 75%;
+    
+}
+
+/*----- TÍTULO PRINCIPAL -----*/
+.main-content h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: #ffffff;
+    align-items: flex-star;
+}
+
+/*----- TEXTO DE PRESENTACIÓN -----*/
+.descripcion{
+    color: #ffffff;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 5px;
+   
+}
+
+/*----- TEXTO DE CONTACTO -----*/
+.contacta{
+    margin-top: 25px;
+    font-size: 20px;
+    color: #ffffff;
+   
+}
+
+/*----- RESALTAR EMAIL -----*/
+.resaltar{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+    color: #2fb6b6
+}
+
+.btn-cv{
+    text-align: center;
+    width: 150px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid #000000;
+    background-color: #c5c5c5;
+    color:#757575;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+}
+
+
+/*--------------------------------------------------------------
+    ICONOS DE REDES SOCIALES
+--------------------------------------------------------------*/
+
+/*----- ESTILO DE LOS ICONOS -----*/
+.logoredsocial {
+    display: inline-block;
+    margin: 0 10px;
+}
+.logoredsocial img{
+    width: 60px;
+    height: 60px;
+    display: block;
+    transition: transform .25s ease;
+    
+}
+
+/*----- EFECTO HOVER EN ICONOS -----*/
+.logoredsocial:hover img{
+    filter: invert(1);
+    transform: translateY(-7px);
+}
+
+/*----- CONTENEDOR DE LOS ICONOS -----*/
+.contenedor-redessociales{
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+    display:inline-block
+}
+
+
+/*****************************************************************
+    CONTENIDO PRINCIPAL DE LA PAGINA DESCRIPCIÓN
+*****************************************************************/
+.titulodescripcion{
+    
+    text-shadow: 2px 1px 5px   #ffffff;
+
+}
+.contenido-descripcion{
+    margin:200px 0px 0px 220px;
+}
+.sobremi{
+    background-color: #5e5e5e;
+    padding: 10px;
+    border-radius: 5px;
+    border: 3px solid #a5a5a5;
+    margin: 40px 0px 0px 0px;
+    width: 1300px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color:#ffffff;
+}
+
+
+
+/*****************************************************************
+                CONTENIDO PORTFOLIO
+*****************************************************************/
+/* ===========================
+   ESTILO DE TARJETAS DEL PORTFOLIO
+   =========================== */
+
+/* CONTENEDOR DE TARJETAS */
+.proyectos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    justify-items: center;
+    padding: 20px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto; /* CENTRADO */
+}
+
+
+/* TARJETA VERTICAL */
+.proyecto-card{
+    background-color: #1b1b2f;
+    border: 1px solid #2d2d44;
+    border-radius: 12px;
+    padding: 20px;
+    width: 100%;
+    max-width: 320px; /* MÁS PEQUEÑA */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.proyecto-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px rgba(120, 82, 255, 0.3);
+}
+
+/**********TÍTULO*********/
+.proyecto-titulo{
+    color: #757575;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+}
+/**********DESCRIPCIÓN*********/
+.proyecto-descripcion{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    color:#c5c5c5;
+}
+/**********TECNOLOGIAS*********/
+.tecnologia-usada{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tecnologia-usada span{
+    background-color: #2d2d44;
+    color: #e0e0ff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.proyecto-img{
+    width: 100%;
+    height: 361px;
+    border-radius: 10px;
+    border: 1px solid #2d2d44;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+/*****************************************************************
+                CONTENIDO SKILLS
+*****************************************************************/
+
+/*----- CONTENEDOR PRINCIPAL DE LA PÁGINA DE SKILLS -----*/
+.contenido-descripcion2{
+    flex: 1;
+    padding: 40px;
+    color: #ffffff;
+    max-width: 75%; /*AQUI AJUSTAMOS EL TAMAÑO LARGO DE TODOS LOS CONTENEDORES Y LA LINEA QUE ESTA DEBAJO DEL TITULO*/
+    margin-top: 5%;
+    margin-left: 200px;
+}
+
+/*----- TÍTULO PRINCIPAL DE LA PÁGINA -----*/
+.Titulodescripcion2{
+    font-size: 45px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #ffffff; /*AQUI AJUSTAMOS LA LINEA BLANCA QUE ESTA DEBAJO DE EL TITULO, AÑADIMOS COLOR GROSOR ETC...*/
+    padding-bottom: 10px;
+}
+
+/*--------------------------------------------------------------
+    ESTILOS PARA CADA BLOQUE DE SKILLS
+--------------------------------------------------------------*/
+
+/*----- CONTENEDOR DE CADA SECCIÓN DE SKILLS -----*/
+.skills-section{
+    margin-bottom: 50px;
+    padding: 20px;
+    background-color: #5e5e5e;
+    border-radius: 10px;
+    border: 2px solid #8a8a8a;
+}
+
+/*----- TÍTULO DE CADA SECCIÓN -----*/
+.skills-section h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #ffffff;
+    border-left: 5px solid purple;
+    padding-left: 10px;
+}
+
+/*----- LISTAS DE SKILLS -----*/
+.skills-section ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+.skills-section ul li{
+    font-size: 20px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+}
+
+/*----- ICONO DECORATIVO --- EL PUNTITO SU CODIGO ES: ("\2022" o se puede copiar y pegar) PARA CADA SKILL -----*/
+.skills-section ul li::before{
+    content: "•";
+    color: purple;
+    font-size: 28px;
+    margin-right: 10px;
+    line-height: 0;
+}
+
+
+/************************************************
+            CAMBIO DE ESTILO EN ICONOS
+************************************************/
+/* --- Tamaño fijo del área clicable --- */
+.icon-wrapper {
+    margin-top: 20px;
+    width: 50px;          /*  Aumenta el tamaño visible */
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+/* --- Tamaño del icono --- */
+.icon-wrapper img {
+    width: 80px;
+    height: 60px;
+    transition: transform 0.2s ease;
+}
+
+/* --- Hover sin recorte --- */
+.icon-wrapper:hover img {
+    transform: scale(1.15);   /* ← animación suave */
+    filter:invert(1);
+}
+
+/* --- CAMBIO DE ESTILO EN ICONOS--- */
+.logoredsocial2 {
+    display: inline-block;
+    margin: 0 20px;
+}
+/***************************************************
+        ESTILOS CONTACTO
+***************************************************/
+
+.title-contacto{
+    margin: 300px 0 0 250px;
+    text-shadow: 2px 1px 5px #ffffff;
+    color:#464545;
+}
+.lista-contacto{
+    margin: 50px 0 0 250px;
+    border: solid 5px #464545;
+    border-radius: 0 50px 50px 50px;
+    padding: 15px 15px 15px 15px;
+    background: #a5a5a5;
+    max-width: 500px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.contenedor-redessociales3{
+    display: flex;
+    justify-content: center;
+    align-items: center;   /* ✔ iconos perfectamente alineados */
+    gap: 25px;
+    margin: 30px 0 0 250px; /* si quieres mantener el desplazamiento lateral */
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+/* ----- MÓVIL (pantallas menores a 768px) ----- */
+@media (max-width: 768px) {
+
+    /* Layout general */
+    body {
+        flex-direction: column;
+    }
+
+    /* Columna izquierda convertida en menú superior */
+    .columnanav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+
+    /* Imagen de perfil */
+    #imgperfil {
+        margin: 20px auto;
+        width: 120px;
+    }
+
+    /* Menú */
+    nav {
+        margin-top: 10px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav ul li a {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    /* Contenido principal */
+    .main-content {
+        margin: 20px auto;
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .main-content h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .descripcion {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .contacta {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    /* Redes sociales */
+    .contenedor-redessociales {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        margin: 20px 0 10px 0;
+        display: block;
+        gap: 20px;
+        
+    }
+
+    .logoredsocial img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* Botón CV */
+    .btn-cv {
+        margin: 20px auto;
+        display: block;
+    }
+
+    /* Página descripción */
+    .contenido-descripcion {
+        margin: 20px;
+    }
+
+    .sobremi {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    /* Portfolio */
+    .proyectos {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 30px;
+
+    }
+
+    .proyecto-img {
+        height: auto;
+    }
+
+    /* Skills */
+    .contenido-descripcion2 {
+        display: flex;
+        flex-direction: column;
+        margin: 0px 0px 0px 0;
+        max-width: 100%;
+        padding: 0px;
+        
+    }
+    .alineacion{
+        display: flex;
+        flex-wrap: wrap;
+        
+    }
+
+    .Titulodescripcion2 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    /* Contacto */
+    .title-contacto,
+    .lista-contacto,
+    .contenedor-redessociales3 {
+       margin: 20px 20px 20px 20px;
+    }
+
+    .lista-contacto {
+        max-width: 100%;
+        font-size: 18px;
+    }
+}
