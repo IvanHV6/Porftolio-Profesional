@@ -1,14 +1,15 @@
 const text = "¡Hola! Soy Iván Hernández";
-const speed = 80;      // velocidad al escribir
-const eraseSpeed = 100; // velocidad al borrar
-const delay = 1000;    // pausa antes de borrar o reescribir
+const speed = 80;
+const eraseSpeed = 100;
+const delay = 1000;
 
 let index = 0;
 let deleting = false;
+const minIndex = 1; // ¡ H siempre visible
 
 function typeEffect() {
   const element = document.getElementById("typewriter");
-  if (!element) return; // por si no encuentra el elemento
+  if (!element) return;
 
   if (!deleting) {
     // Escribiendo
@@ -21,13 +22,13 @@ function typeEffect() {
       return;
     }
   } else {
-    // Borrando
+    // Borrando pero sin pasar del mínimo
     element.textContent = text.substring(0, index);
     index--;
 
-    if (index < 0) {
+    if (index < minIndex) {
       deleting = false;
-      index = 0; // muy importante: no dejar index en negativo
+      index = minIndex;
       setTimeout(typeEffect, delay);
       return;
     }
@@ -37,3 +38,4 @@ function typeEffect() {
 }
 
 typeEffect();
+
